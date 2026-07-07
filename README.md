@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
+| [3889-mirror-frequency-distance](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3889-mirror-frequency-distance) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -44,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
+## Hash Table
+|  |
+| ------- |
+| [3889-mirror-frequency-distance](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3889-mirror-frequency-distance) |
+## Counting
+|  |
+| ------- |
+| [3889-mirror-frequency-distance](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3889-mirror-frequency-distance) |
 <!---LeetCode Topics End-->
