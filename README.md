@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3708-longest-fibonacci-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3708-longest-fibonacci-subarray) |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3809-best-reachable-tower](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3809-best-reachable-tower) |
 ## Sorting
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Greedy
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Union-Find
 |  |
 | ------- |
@@ -88,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 <!---LeetCode Topics End-->
