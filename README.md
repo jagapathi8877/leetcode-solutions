@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1288-remove-covered-intervals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3767-maximize-points-after-choosing-k-tasks) |
