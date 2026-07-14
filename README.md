@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1288-remove-covered-intervals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3708-longest-fibonacci-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3708-longest-fibonacci-subarray) |
@@ -119,4 +120,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+## Matrix
+|  |
+| ------- |
+| [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
+## Simulation
+|  |
+| ------- |
+| [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 <!---LeetCode Topics End-->
