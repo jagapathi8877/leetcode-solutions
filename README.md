@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3001-minimum-moves-to-capture-the-queen) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3648-minimum-sensors-to-cover-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3648-minimum-sensors-to-cover-grid) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3708-longest-fibonacci-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3708-longest-fibonacci-subarray) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
