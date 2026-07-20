@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [3713-longest-balanced-substring-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3713-longest-balanced-substring-i) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0853-car-fleet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0853-car-fleet) |
 ## Monotonic Stack
 |  |
