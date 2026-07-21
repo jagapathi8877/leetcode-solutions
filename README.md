@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
+| [3499-maximize-active-section-with-trade-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3713-longest-balanced-substring-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3713-longest-balanced-substring-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [1291-sequential-digits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1291-sequential-digits) |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3001-minimum-moves-to-capture-the-queen) |
+| [3499-maximize-active-section-with-trade-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3713-longest-balanced-substring-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3713-longest-balanced-substring-i) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 ## Binary Search
