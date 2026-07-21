@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 | [0238-product-of-array-except-self](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [0560-subarray-sum-equals-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Heap (Priority Queue)
 |  |
@@ -183,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0853-car-fleet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0853-car-fleet) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
