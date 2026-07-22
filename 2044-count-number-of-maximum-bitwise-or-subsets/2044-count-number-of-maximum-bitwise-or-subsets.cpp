@@ -7,7 +7,6 @@ public:
             if(sum == maxi ) cnt++;
             return ;
         }
-        cout << sum << endl ;
         rec(i+1 , nums , sum | nums[i], maxi , cnt) ;
         rec(i+1 , nums , sum , maxi , cnt) ;
     }
