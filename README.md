@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [1922-count-good-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3001-minimum-moves-to-capture-the-queen) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [1922-count-good-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## String
 |  |
 | ------- |
