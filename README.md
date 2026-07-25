@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [0763-partition-labels](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0763-partition-labels) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
