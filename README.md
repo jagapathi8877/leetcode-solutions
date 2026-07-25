@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Array
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [0560-subarray-sum-equals-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
