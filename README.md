@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
+| [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Array
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
+| [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
@@ -230,4 +232,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
