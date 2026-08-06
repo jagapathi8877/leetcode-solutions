@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
+| [0983-minimum-cost-for-tickets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Array
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0853-car-fleet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0853-car-fleet) |
+| [0983-minimum-cost-for-tickets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1260-shift-2d-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
