@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Array
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -245,8 +247,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 <!---LeetCode Topics End-->
