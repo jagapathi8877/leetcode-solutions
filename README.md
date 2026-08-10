@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1922-count-good-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3001-minimum-moves-to-capture-the-queen) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Array
@@ -285,4 +287,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+## Minimax
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
+## Game Theory
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
+## Nim Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
+## Sprague–Grundy Theorem
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
 <!---LeetCode Topics End-->
