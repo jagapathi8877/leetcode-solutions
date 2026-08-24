@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0268-missing-number) |
 | [0650-2-keys-keyboard](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0650-2-keys-keyboard) |
+| [0866-prime-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [1248-count-number-of-nice-subarrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0204-count-primes) |
+| [0866-prime-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0204-count-primes) |
+| [0866-prime-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2523-closest-prime-numbers-in-range](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2523-closest-prime-numbers-in-range) |
