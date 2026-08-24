@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0784-letter-case-permutation](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0784-letter-case-permutation) |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
