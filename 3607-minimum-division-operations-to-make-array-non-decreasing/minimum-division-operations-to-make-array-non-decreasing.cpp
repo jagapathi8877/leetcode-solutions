@@ -16,7 +16,7 @@ public:
         int ans = 0 ;
         for(int i = arr.size() - 2 ; i >= 0  ; i--)
         {
-            if(arr[i] > arr[i + 1]) 
+            while(arr[i] > arr[i + 1]) 
             {
                 if(arr[i] == 1) return -1;
                 arr[i] = spf[arr[i]];
