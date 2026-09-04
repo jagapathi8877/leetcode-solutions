@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
+| [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0763-partition-labels) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3767-maximize-points-after-choosing-k-tasks) |
 ## Hash Table
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1310-xor-queries-of-a-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1310-xor-queries-of-a-subarray) |
+| [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
