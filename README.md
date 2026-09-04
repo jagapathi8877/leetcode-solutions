@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0866-prime-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [1248-count-number-of-nice-subarrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
+| [1808-maximize-number-of-nice-divisors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1808-maximize-number-of-nice-divisors) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [1922-count-good-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1922-count-good-numbers) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0231-power-of-two](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0231-power-of-two) |
+| [1808-maximize-number-of-nice-divisors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1808-maximize-number-of-nice-divisors) |
 | [1922-count-good-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## String
 |  |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0866-prime-palindrome) |
+| [1808-maximize-number-of-nice-divisors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1808-maximize-number-of-nice-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
