@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0204-count-primes) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
@@ -478,4 +480,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
