@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 | [0071-simplify-path](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0763-partition-labels](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0784-letter-case-permutation](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [1143-longest-common-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0097-interleaving-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
