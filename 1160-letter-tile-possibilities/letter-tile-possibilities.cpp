@@ -14,7 +14,7 @@ public:
                 temp.pop_back();
             }
         }
-        if(temp.size() != 0 and temp.size() == 0) return ;
+        if(temp.size() != 0 and temp.size() == s.size()) return ;
     }
     int numTilePossibilities(string s) {
         int n = s.size();
