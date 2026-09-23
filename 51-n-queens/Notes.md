@@ -1,0 +1,1 @@
+<h2>n-queens Notes</h2><hr>[ Time taken: 17hrs 53m 2s ]
