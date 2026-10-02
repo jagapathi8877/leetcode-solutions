@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0045-jump-game-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0054-spiral-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0202-happy-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0221-maximal-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0221-maximal-square) |
@@ -413,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
@@ -527,4 +531,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0022-generate-parentheses) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
