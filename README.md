@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 | [3708-longest-fibonacci-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3708-longest-fibonacci-subarray) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3767-maximize-points-after-choosing-k-tasks) |
 | [3809-best-reachable-tower](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3809-best-reachable-tower) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3767-maximize-points-after-choosing-k-tasks) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3767-maximize-points-after-choosing-k-tasks) |
 ## Hash Table
 |  |
