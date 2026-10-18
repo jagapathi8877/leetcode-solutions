@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0338-counting-bits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0377-combination-sum-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0377-combination-sum-iv) |
+| [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0650-2-keys-keyboard](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0650-2-keys-keyboard) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0377-combination-sum-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0377-combination-sum-iv) |
+| [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0498-diagonal-traverse](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0498-diagonal-traverse) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0784-letter-case-permutation](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [1310-xor-queries-of-a-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
@@ -433,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
+| [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0784-letter-case-permutation](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
@@ -554,4 +558,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0037-sudoku-solver) |
+## Bitmask
+|  |
+| ------- |
+| [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 <!---LeetCode Topics End-->
