@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0576-out-of-boundary-paths](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0576-out-of-boundary-paths) |
 | [0647-palindromic-substrings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0650-2-keys-keyboard](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0650-2-keys-keyboard) |
+| [0688-knight-probability-in-chessboard](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0688-knight-probability-in-chessboard) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1143-longest-common-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
