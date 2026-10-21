@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
+| [2684-maximum-number-of-moves-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3693-climbing-stairs-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Array
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2614-prime-in-diagonal](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
+| [2684-maximum-number-of-moves-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3115-maximum-prime-difference](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1914-cyclically-rotating-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2614-prime-in-diagonal](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
+| [2684-maximum-number-of-moves-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 ## Simulation
 |  |
 | ------- |
