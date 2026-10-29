@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/longest-resilient-subarray-i/">4438. Longest Resilient Subarray I</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> and an integer <code>k</code>.</p>
+<h2><a href="https://leetcode.com/problems/longest-resilient-subarray-i">4438. Longest Resilient Subarray I</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> and an integer <code>k</code>.</p>
 
 <p>A <span data-keyword="subarray-nonempty">subarray</span> is <strong>resilient</strong> if, for <strong>every</strong> position in it, deleting the element at that position leaves the <strong>remaining</strong> elements with a <strong>sum divisible</strong> by <code>k</code>.</p>
 
