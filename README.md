@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0650-2-keys-keyboard](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0650-2-keys-keyboard) |
 | [0836-rectangle-overlap](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0866-prime-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0866-prime-palindrome) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0377-combination-sum-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0377-combination-sum-iv) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0498-diagonal-traverse](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0498-diagonal-traverse) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
