@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1310-xor-queries-of-a-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0853-car-fleet) |
 | [1288-remove-covered-intervals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0763-partition-labels](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0845-longest-mountain-in-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -335,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
