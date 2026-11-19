@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2614-prime-in-diagonal](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3767-maximize-points-after-choosing-k-tasks) |
