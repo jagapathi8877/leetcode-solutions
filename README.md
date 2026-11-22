@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
