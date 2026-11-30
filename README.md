@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1310-xor-queries-of-a-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
@@ -623,4 +625,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
