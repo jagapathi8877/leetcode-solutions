@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0377-combination-sum-iv) |
 | [0473-matchsticks-to-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0576-out-of-boundary-paths](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0576-out-of-boundary-paths) |
 | [0647-palindromic-substrings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0650-2-keys-keyboard](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0650-2-keys-keyboard) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0498-diagonal-traverse) |
 | [0517-super-washing-machines](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0517-super-washing-machines) |
 | [0518-coin-change-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0735-asteroid-collision) |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0289-game-of-life](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0498-diagonal-traverse](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0498-diagonal-traverse) |
+| [0542-01-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0867-transpose-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -635,4 +638,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
