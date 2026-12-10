@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
+| [2140-solving-questions-with-brainpower](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2140-solving-questions-with-brainpower](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2256-minimum-average-difference](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
