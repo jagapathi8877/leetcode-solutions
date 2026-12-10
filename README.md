@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2317-maximum-xor-after-operations](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2317-maximum-xor-after-operations) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -466,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1706-where-will-the-ball-fall](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1914-cyclically-rotating-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
