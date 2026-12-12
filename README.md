@@ -392,10 +392,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Bit Manipulation
 |  |
@@ -667,4 +669,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0542-01-matrix) |
+| [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
