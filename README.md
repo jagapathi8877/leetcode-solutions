@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0198-house-robber](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0221-maximal-square) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0063-unique-paths-ii) |
+| [0200-number-of-islands](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0289-game-of-life](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0289-game-of-life) |
 | [0498-diagonal-traverse](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0498-diagonal-traverse) |
@@ -668,10 +671,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
