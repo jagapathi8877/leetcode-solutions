@@ -2,72 +2,51 @@
 class Solution {
 public:
     int countPyramids(vector<vector<int>>& grid) {
-        int m = grid.size();
-        int n = grid[0].size();
-
-        vector<vector<int>> prefix(m, vector<int>(n+1, 0));
-
-        // Build row-wise prefix sum
-        for(int i = 0; i < m; i++) {
-            for(int j = 0; j < n; j++) {
-                prefix[i][j+1] = prefix[i][j] + grid[i][j];
-            }
-        }
-
-        int ans = 0;
-
-        // Normal pyramids
-        for(int i = 0; i < m; i++) {
-            for(int j = 0; j < n; j++) {
-
-                if(grid[i][j] == 0)
-                    continue;
-
-                for(int h = 2; i+h-1 < m; h++) {
-                    int row = i+h-1;
-                    int left = j-h+1;
-                    int right = j+h-1;
-
-                    if(left < 0 || right >= n)
-                        break;
-
-                    int sum = prefix[row][right+1] - prefix[row][left];
-
-                    if(sum == 2*h-1)
-                        ans++;
-                    else
-                        break;
+       int m = grid.size(), n = grid[0].size() ;
+        vector<vector<int>>pref(m , vector<int>(n+1,0)) ;
+        for(int i = 0 ; i < m ; i++) for(int j = 0 ; j < n ; j++) pref[i][j+1] = pref[i][j] + grid[i][j] ;
+        int cnt = 0 ;
+        //Go down 
+        for(int i = 0 ; i < m ; i++)
+        {
+            for(int j = 0 ; j < n ; j++)
+            {
+                if(grid[i][j] == 1)
+                {
+                    for(int k = 2 ; ; k++)
+                    {
+                        int row = i+k-1 ;
+                        int left = j - k + 1 , right = j + k-1 ;
+                        if(left < 0 or right >= n or row >= m) break ;
+                        int tot = pref[row][right+1] - pref[row][left] ;
+                        if(tot == 2*k -1) cnt++;
+                        else break ;
+                    }
                 }
             }
         }
-
-        // Inverse pyramids
-        for(int i = 0; i < m; i++) {
-            for(int j = 0; j < n; j++) {
-
-                if(grid[i][j] == 0)
-                    continue;
-
-                for(int h = 2; i-h+1 >= 0; h++) {
-                    int row = i-h+1;
-                    int left = j-h+1;
-                    int right = j+h-1;
-
-                    if(left < 0 || right >= n)
-                        break;
-
-                    int sum = prefix[row][right+1] - prefix[row][left];
-
-                    if(sum == 2*h-1)
-                        ans++;
-                    else
-                        break;
+        //Go Up
+        for(int i = 0 ; i < m ; i++)
+        {
+            for(int j = 0 ; j < n ; j++)
+            {
+                if(grid[i][j] == 1)
+                {
+                    for(int k = 2 ; ; k++)
+                    {
+                        int row = i - k + 1 ;
+                        int left = j -k + 1 , right = j + k - 1 ;
+                        if(left < 0 or right >= n or row < 0) break ;
+                        int tot = pref[row][right+1] - pref[row][left] ;
+                        if(tot == 2 * k - 1) cnt++;
+                        else break ;
+                    }
                 }
             }
         }
-
-        return ans;
+        return cnt ;
     }
+
 };
 
 // [[1,1,1,1,0],
