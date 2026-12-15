@@ -29,7 +29,7 @@ public:
         return mp[ne] = ans ;
     }
     int shoppingOffers(vector<int>& pr, vector<vector<int>>& sp, vector<int>& ne) {
-        mp.clear() ;
+       
        return rec(pr , sp , ne) ;
     }
 };
