@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
 | [2140-solving-questions-with-brainpower](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
+| [2320-count-number-of-ways-to-place-houses](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2320-count-number-of-ways-to-place-houses) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
