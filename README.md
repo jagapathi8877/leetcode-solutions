@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2207-maximize-number-of-subsequences-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2207-maximize-number-of-subsequences-in-a-string) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2140-solving-questions-with-brainpower](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2256-minimum-average-difference](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2256-minimum-average-difference) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -349,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [3312-sorted-gcd-pair-queries](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3713-longest-balanced-substring-i](https://github.com/jagapathi8877/leetcode-solutions/tree/master/3713-longest-balanced-substring-i) |
