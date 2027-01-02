@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jagapathi8877/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1143-longest-common-subsequence](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1754-largest-merge-of-two-strings](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1980-find-unique-binary-string](https://github.com/jagapathi8877/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2008-maximum-earnings-from-taxi](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2008-maximum-earnings-from-taxi) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jagapathi8877/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
